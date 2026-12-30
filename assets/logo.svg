@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">42env</title>
+  <desc id="desc">Terminal prompt with the number 42: a ready-made development environment for 42 students.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101828"/>
+      <stop offset="1" stop-color="#311b92"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#bg)"/>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="none" stroke="#2dd4bf" stroke-opacity="0.4" stroke-width="2"/>
+  <!-- terminal dots -->
+  <circle cx="52" cy="52" r="10" fill="#f87171"/>
+  <circle cx="86" cy="52" r="10" fill="#fbbf24"/>
+  <circle cx="120" cy="52" r="10" fill="#4ade80"/>
+  <!-- prompt -->
+  <path d="M48 118 L84 146 L48 174" fill="none" stroke="#2dd4bf" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 42 -->
+  <text x="168" y="176" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="92" font-weight="800" fill="#e6edf3">42</text>
+  <!-- cursor -->
+  <rect x="48" y="200" width="52" height="14" rx="7" fill="#2dd4bf"/>
+</svg>
